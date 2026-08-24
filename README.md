@@ -1,18 +1,18 @@
 # WallieVault
 
-WallieVault es la base de conocimiento principal del proyecto Wallie.
+WallieVault is the main knowledge base for the Wallie project.
 
-Este repositorio almacena notas en formato Markdown compatibles con Obsidian.
+This repository stores notes in Markdown format compatible with Obsidian.
 
-## Estructura
+## Structure
 
-- `00_Inbox`: ideas rápidas y notas pendientes de organizar.
-- `01_Projects`: proyectos activos como Wallie, Orion y laboratorios.
-- `02_Knowledge`: conocimiento permanente por área.
-- `03_References`: documentación externa, enlaces, datasheets y recursos.
-- `04_Daily`: bitácoras diarias y seguimiento.
-- `05_Templates`: plantillas reutilizables.
+- `00_Inbox`: Quick ideas and notes waiting to be organized.
+- `01_Projects`: Active projects such as Wallie, Orion, and labs.
+- `02_Knowledge`: Permanent knowledge organized by area.
+- `03_References`: External documentation, links, datasheets, and resources.
+- `04_Daily`: Daily logs and progress tracking.
+- `05_Templates`: Reusable templates.
 
-## Filosofía
+## Philosophy
 
-El conocimiento debe vivir primero como archivos Markdown simples, versionados con Git y fáciles de leer por humanos y por sistemas de IA.
+Knowledge should live first as simple Markdown files, version-controlled with Git, and easy to read by both humans and AI systems.
