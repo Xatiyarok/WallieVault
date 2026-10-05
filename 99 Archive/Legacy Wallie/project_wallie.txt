@@ -1,0 +1,26 @@
+Proyecto Wallie
+
+Hardware:
+- Raspberry Pi 4
+
+Servicios instalados:
+- Homepage
+- Portainer
+- Uptime Kuma
+- Filebrowser
+- Ollama
+- AnythingLLM
+
+Conectividad:
+- Tailscale para acceso remoto
+
+Objetivo:
+- Construir un segundo cerebro
+- Incorporar memoria persistente
+- Implementar RAG
+- Integrar sensores
+- Agregar voz
+
+Arquitectura:
+- Raspberry Pi para infraestructura
+- Nodo de IA más potente en el futuro (Lenovo)
